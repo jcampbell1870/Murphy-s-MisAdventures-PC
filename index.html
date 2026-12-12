@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#15376b">
+    <meta name="description" content="Follow the clues, find Murphy, and share a little kindness in this cheerful mystery adventure.">
+    <title>Murphy's MisAdventures</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Murphy's MisAdventures home">
+          <span class="brand-mark" aria-hidden="true">M!</span>
+          <span>Murphy's <b>MisAdventures</b></span>
+        </a>
+        <div class="topbar-note"><span class="sparkle" aria-hidden="true">✦</span> A sharing-and-caring mystery</div>
+      </header>
+
+      <section id="welcome" class="welcome screen" aria-labelledby="welcome-title">
+        <div class="welcome-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="rainbow"><i></i><i></i><i></i><i></i></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="mascot">
+            <span class="ear ear-left"></span><span class="ear ear-right"></span>
+            <span class="bear-face"><i class="eye eye-left"></i><i class="eye eye-right"></i><i class="muzzle"></i><i class="heart">♥</i></span>
+            <span class="scarf"></span>
+          </div>
+          <span class="floating-note note-one">★</span><span class="floating-note note-two">♥</span>
+        </div>
+        <div class="welcome-copy">
+          <p class="eyebrow">A little mystery. A lot of heart.</p>
+          <h1 id="welcome-title">Where did Murphy<br><span>wander off to?</span></h1>
+          <p>Pack your curiosity! Follow the clues, explore new places, and help Murphy make every misadventure a little kinder.</p>
+          <button id="start-game" class="button button-primary">Start the adventure <span aria-hidden="true">➜</span></button>
+          <p class="welcome-foot">3 cases · no timers · kindness always counts</p>
+        </div>
+      </section>
+
+      <section id="play" class="play-screen screen" hidden aria-live="polite">
+        <div class="game-heading">
+          <div>
+            <p id="case-kicker" class="eyebrow">CASE 1 OF 3</p>
+            <h1 id="step-title">Your first clue</h1>
+          </div>
+          <div class="progress-wrap" aria-label="Adventure progress">
+            <span id="progress-label">0 of 3 found</span>
+            <div class="progress-track"><span id="progress-fill"></span></div>
+          </div>
+        </div>
+
+        <div class="game-layout">
+          <aside class="clue-card">
+            <div class="clue-icon" aria-hidden="true">🔎</div>
+            <p class="card-label">MURPHY'S CLUE</p>
+            <p id="clue-text" class="clue-text"></p>
+            <p class="clue-tip"><span aria-hidden="true">💡</span> Read the clue carefully. You can take your time!</p>
+          </aside>
+          <section class="adventure-panel" aria-label="Adventure">
+            <div id="map-panel">
+              <div class="panel-intro"><h2>Where should we look?</h2><p>Choose the place that best matches Murphy's clue.</p></div>
+              <div id="destination-list" class="destination-list"></div>
+              <p id="map-feedback" class="feedback" role="status"></p>
+            </div>
+            <div id="search-panel" hidden>
+              <div class="panel-intro"><h2 id="search-heading"></h2><p id="search-subheading"></p></div>
+              <div id="scene-art" class="scene-art" aria-hidden="true"></div>
+              <div id="spot-list" class="spot-list"></div>
+              <p id="search-feedback" class="feedback" role="status"></p>
+            </div>
+            <div id="choice-panel" hidden>
+              <div class="panel-intro"><h2>One more thing...</h2><p id="choice-prompt"></p></div>
+              <div id="choice-list" class="choice-list"></div>
+              <p id="choice-feedback" class="feedback" role="status"></p>
+            </div>
+          </section>
+        </div>
+        <footer class="game-footer"><span>Take a breath, look around, and help one another.</span><button id="restart-game" class="text-button">Start over</button></footer>
+      </section>
+
+      <section id="ending" class="ending screen" hidden aria-labelledby="ending-title">
+        <div class="ending-badge" aria-hidden="true">♥</div>
+        <p class="eyebrow">CASE FILE: KINDNESS SOLVED</p>
+        <h1 id="ending-title">You found Murphy!</h1>
+        <p id="ending-copy">You followed every clue and made the world a little brighter.</p>
+        <div class="ending-stats"><span>3 <small>clues solved</small></span><span>∞ <small>kindness shared</small></span></div>
+        <button id="play-again" class="button button-primary">Play again <span aria-hidden="true">➜</span></button>
+      </section>
+
+      <footer class="site-footer">An original kindness adventure inspired by the world of <i>Murphy's MisAdventures</i>.</footer>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

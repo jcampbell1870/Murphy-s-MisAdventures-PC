@@ -1,0 +1,19 @@
+{
+  "name": "Murphy's MisAdventures",
+  "short_name": "Murphy's",
+  "description": "Follow the clues, find Murphy, and share a little kindness.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eaf3ff",
+  "theme_color": "#15376b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
